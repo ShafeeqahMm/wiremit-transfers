@@ -59,7 +59,7 @@ def create_transfer(data: NewTransfer):
             (data.customerId, data.recipientId, data.amount, fee, data.amount + fee),
         ).fetchone()
         
-        TransferId = Path(gt=0, le=2147483647)
+        
 
 TransferId = Path(gt=0, le=2147483647)
 
@@ -110,3 +110,4 @@ def list_customer_transfers(
                ORDER BY created_at DESC, id DESC""",
             (id, status, status),
         ).fetchall()
+        
